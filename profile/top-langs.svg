@@ -4,10 +4,10 @@
 <text x="22" y="34" fill="#8957E5" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18px" font-weight="700" text-anchor="start">Most Used Languages</text>
 <rect x="22.00" y="63" width="254.83" height="10" fill="#8957E5"/>
 <rect x="276.83" y="63" width="107.25" height="10" fill="#A78BFA"/>
-<rect x="384.08" y="63" width="56.94" height="10" fill="#FACC15"/>
-<rect x="441.02" y="63" width="10.09" height="10" fill="#58A6FF"/>
+<rect x="384.07" y="63" width="56.94" height="10" fill="#FACC15"/>
+<rect x="441.01" y="63" width="10.09" height="10" fill="#58A6FF"/>
 <rect x="451.11" y="63" width="9.57" height="10" fill="#3FB950"/>
-<rect x="460.68" y="63" width="5.75" height="10" fill="#F78166"/>
+<rect x="460.67" y="63" width="5.76" height="10" fill="#F78166"/>
 <rect x="466.43" y="63" width="3.70" height="10" fill="#D2A8FF"/>
 <rect x="470.13" y="63" width="2.87" height="10" fill="#8B949E"/>
 <circle cx="28" cy="99" r="4" fill="#8957E5"/>
