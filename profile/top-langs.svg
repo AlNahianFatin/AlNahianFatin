@@ -2,23 +2,23 @@
 <title>AlNahianFatin Most Used Languages</title>
 <rect x="0.5" y="0.5" width="494" height="309" rx="9" fill="none" stroke="#8957E5" stroke-opacity="0.28"/>
 <text x="22" y="34" fill="#8957E5" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18px" font-weight="700" text-anchor="start">Most Used Languages</text>
-<rect x="22.00" y="63" width="247.35" height="10" fill="#8957E5"/>
-<rect x="269.35" y="63" width="117.31" height="10" fill="#A78BFA"/>
-<rect x="386.66" y="63" width="55.27" height="10" fill="#FACC15"/>
-<rect x="441.93" y="63" width="9.80" height="10" fill="#58A6FF"/>
-<rect x="451.72" y="63" width="9.29" height="10" fill="#3FB950"/>
-<rect x="461.01" y="63" width="5.61" height="10" fill="#F78166"/>
-<rect x="466.62" y="63" width="3.59" height="10" fill="#D2A8FF"/>
-<rect x="470.21" y="63" width="2.79" height="10" fill="#8B949E"/>
+<rect x="22.00" y="63" width="247.13" height="10" fill="#8957E5"/>
+<rect x="269.13" y="63" width="117.61" height="10" fill="#A78BFA"/>
+<rect x="386.74" y="63" width="55.22" height="10" fill="#FACC15"/>
+<rect x="441.95" y="63" width="9.79" height="10" fill="#58A6FF"/>
+<rect x="451.74" y="63" width="9.28" height="10" fill="#3FB950"/>
+<rect x="461.02" y="63" width="5.61" height="10" fill="#F78166"/>
+<rect x="466.63" y="63" width="3.59" height="10" fill="#D2A8FF"/>
+<rect x="470.22" y="63" width="2.78" height="10" fill="#8B949E"/>
 <circle cx="28" cy="99" r="4" fill="#8957E5"/>
 <text x="42" y="103" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">PHP</text>
 <text x="470" y="103" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">54.8%</text>
 <circle cx="28" cy="123" r="4" fill="#A78BFA"/>
 <text x="42" y="127" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">TypeScript</text>
-<text x="470" y="127" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">26.0%</text>
+<text x="470" y="127" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">26.1%</text>
 <circle cx="28" cy="147" r="4" fill="#FACC15"/>
 <text x="42" y="151" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">Jupyter Notebook</text>
-<text x="470" y="151" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">12.3%</text>
+<text x="470" y="151" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">12.2%</text>
 <circle cx="28" cy="171" r="4" fill="#58A6FF"/>
 <text x="42" y="175" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">C#</text>
 <text x="470" y="175" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.2%</text>
