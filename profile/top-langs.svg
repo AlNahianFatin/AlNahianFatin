@@ -2,35 +2,35 @@
 <title>AlNahianFatin Most Used Languages</title>
 <rect x="0.5" y="0.5" width="494" height="309" rx="9" fill="none" stroke="#8957E5" stroke-opacity="0.28"/>
 <text x="22" y="34" fill="#8957E5" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18px" font-weight="700" text-anchor="start">Most Used Languages</text>
-<rect x="22.00" y="63" width="236.24" height="10" fill="#8957E5"/>
-<rect x="258.24" y="63" width="124.36" height="10" fill="#A78BFA"/>
-<rect x="382.60" y="63" width="52.79" height="10" fill="#FACC15"/>
-<rect x="435.38" y="63" width="13.09" height="10" fill="#58A6FF"/>
-<rect x="448.48" y="63" width="9.36" height="10" fill="#3FB950"/>
-<rect x="457.84" y="63" width="8.87" height="10" fill="#F78166"/>
-<rect x="466.70" y="63" width="3.44" height="10" fill="#D2A8FF"/>
+<rect x="22.00" y="63" width="230.27" height="10" fill="#8957E5"/>
+<rect x="252.27" y="63" width="132.52" height="10" fill="#A78BFA"/>
+<rect x="384.79" y="63" width="51.45" height="10" fill="#FACC15"/>
+<rect x="436.24" y="63" width="12.78" height="10" fill="#58A6FF"/>
+<rect x="449.02" y="63" width="9.12" height="10" fill="#3FB950"/>
+<rect x="458.14" y="63" width="8.65" height="10" fill="#F78166"/>
+<rect x="466.79" y="63" width="3.35" height="10" fill="#D2A8FF"/>
 <rect x="470.14" y="63" width="2.86" height="10" fill="#8B949E"/>
 <circle cx="28" cy="99" r="4" fill="#8957E5"/>
 <text x="42" y="103" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">PHP</text>
-<text x="470" y="103" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">52.4%</text>
+<text x="470" y="103" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">51.1%</text>
 <circle cx="28" cy="123" r="4" fill="#A78BFA"/>
 <text x="42" y="127" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">TypeScript</text>
-<text x="470" y="127" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">27.6%</text>
+<text x="470" y="127" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">29.4%</text>
 <circle cx="28" cy="147" r="4" fill="#FACC15"/>
 <text x="42" y="151" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">Jupyter Notebook</text>
-<text x="470" y="151" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">11.7%</text>
+<text x="470" y="151" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">11.4%</text>
 <circle cx="28" cy="171" r="4" fill="#58A6FF"/>
 <text x="42" y="175" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">JavaScript</text>
-<text x="470" y="175" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.9%</text>
+<text x="470" y="175" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.8%</text>
 <circle cx="28" cy="195" r="4" fill="#3FB950"/>
 <text x="42" y="199" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">C#</text>
-<text x="470" y="199" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.1%</text>
+<text x="470" y="199" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.0%</text>
 <circle cx="28" cy="219" r="4" fill="#F78166"/>
 <text x="42" y="223" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">Java</text>
-<text x="470" y="223" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">2.0%</text>
+<text x="470" y="223" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">1.9%</text>
 <circle cx="28" cy="243" r="4" fill="#D2A8FF"/>
 <text x="42" y="247" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">HTML</text>
-<text x="470" y="247" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">0.8%</text>
+<text x="470" y="247" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">0.7%</text>
 <circle cx="28" cy="267" r="4" fill="#8B949E"/>
 <text x="42" y="271" fill="#A78BFA" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="start">CSS</text>
 <text x="470" y="271" fill="#808080" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11px" font-weight="500" text-anchor="end">0.6%</text>
